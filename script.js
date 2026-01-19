@@ -9,52 +9,15 @@ let selectedSource = '기출'; // '기출' or 'all'
 
 // Initialize questions from loaded script
 function initQuiz() {
-    if (typeof QUESTIONS !== 'undefined') {
-        allQuestions = QUESTIONS;
+    if (typeof questionData !== 'undefined') {
+        allQuestions = questionData;
         console.log("Loaded questions:", allQuestions.length);
         const countElem = document.getElementById('total-q-count');
-        if (countElem) countElem.innerText = allQuestions.length;
-
-        // 동적으로 과목 버튼 생성
-        generateSubjectButtons();
-
+        if (countElem) countElem.innerText = allQuestions.length + "+";
     } else {
         console.error("questions.js failed to load.");
         alert("데이터 파일을 불러오지 못했습니다. 새로고침을 해주세요.");
     }
-}
-
-function generateSubjectButtons() {
-    // 과목 목록 추출 (중복 제거 & 정렬)
-    // 데이터 정제: 너무 길거나(20자 이상), 질문 내용이 포함된 오분류 데이터 제거
-    const subjects = [...new Set(allQuestions
-        .map(q => q.subject)
-        .filter(s => s && s.length < 20 && !s.includes("다음") && !s.includes("설명"))
-    )].sort();
-
-    // HTML 그리드 찾기
-    const grid = document.querySelector('.subject-grid');
-    if (!grid) return;
-
-    grid.innerHTML = ''; // 기존 하드코딩된 버튼 제거
-
-    if (subjects.length === 0) {
-        grid.innerHTML = '<p style="text-align:center; padding:20px; grid-column:1/-1;">불러올 과목 데이터가 없습니다.<br>questions.js/script.js를 확인해주세요.</p>';
-        return;
-    }
-
-    subjects.forEach(subj => {
-        const div = document.createElement('div');
-        div.className = 'subject-card glass';
-        div.innerHTML = `
-            <h4 style="margin-bottom:15px">📚 ${subj}</h4>
-            <div class="button-group">
-                <button class="primary-btn" onclick="startQuiz('${subj}', 'study')">학습하기</button>
-                <button class="glass-btn" onclick="startQuiz('${subj}', 'exam')">모의고사</button>
-            </div>
-        `;
-        grid.appendChild(div);
-    });
 }
 
 window.onload = initQuiz;
@@ -73,23 +36,43 @@ function setSource(src) {
 
 function startQuiz(subject, mode) {
     currentMode = mode;
+
     console.log("Starting Quiz. Subject:", subject, "Mode:", mode);
 
-    // Filter questions by subject
-    // (기존의 source 필터링 로직 제거 - 모든 데이터가 '측량및지형공간정보산업기사'임)
-    let filtered = allQuestions.filter(q => q.subject === subject);
+    // Filter questions by subject AND source
+    let filtered = allQuestions.filter(q => q.subject && q.subject.includes(subject));
+
+    if (selectedSource === '기출') {
+        filtered = filtered.filter(q => {
+            const src = q.source || '';
+            return src === '기출' || src.includes('지적산업기사');
+        });
+    }
 
     console.log("Filtered questions:", filtered.length);
 
     if (filtered.length === 0) {
-        alert(`'${subject}' 과목의 문항이 없습니다.`);
+        alert(`'${subject}' 과목의 문항이 없습니다.\n전체 모드로 시도하시거나 데이터를 확인해주세요.`);
         return;
     }
 
     if (mode === 'exam') {
-        // --- Mock Exam: Random 20 questions ---
-        // 난이도 데이터가 없을 수 있으므로 단순 랜덤
-        currentQuiz = [...filtered].sort(() => 0.5 - Math.random()).slice(0, 20);
+        // --- Mock Exam: Pick 20 questions (4 High, 12 Medium, 4 Low) ---
+        const hardQ = filtered.filter(q => q.difficulty === '상').sort(() => 0.5 - Math.random());
+        const midQ = filtered.filter(q => (q.difficulty === '중' || !q.difficulty)).sort(() => 0.5 - Math.random());
+        const easyQ = filtered.filter(q => q.difficulty === '하').sort(() => 0.5 - Math.random());
+
+        currentQuiz = [
+            ...hardQ.slice(0, 4),
+            ...midQ.slice(0, 12),
+            ...easyQ.slice(0, 4)
+        ];
+
+        if (currentQuiz.length < 20) {
+            const extra = filtered.filter(q => !currentQuiz.includes(q)).sort(() => 0.5 - Math.random());
+            currentQuiz = [...currentQuiz, ...extra.slice(0, 20 - currentQuiz.length)];
+        }
+        currentQuiz = currentQuiz.sort(() => 0.5 - Math.random());
     } else {
         // --- Study Mode: Load all questions in order or shuffled ---
         currentQuiz = [...filtered].sort(() => 0.5 - Math.random());
@@ -137,7 +120,6 @@ function showQuestion() {
     q.options.forEach((opt, idx) => {
         const btn = document.createElement('button');
         btn.className = 'option-btn glass';
-        // 옵션 텍스트 앞에 번호 추가
         btn.innerHTML = `<span class="opt-num">${idx + 1}</span> ${opt}`;
         btn.onclick = () => checkAnswer(idx + 1);
         optionsContainer.appendChild(btn);
