@@ -20,5 +20,6 @@ jobs:
           publish_branch: main
           publish_dir: ./
           destination_dir: surveying_exam
+          keep_files: true
           user_name: 'github-actions[bot]'
           user_email: 'github-actions[bot]@users.noreply.github.com'
