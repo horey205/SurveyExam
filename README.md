@@ -15,8 +15,13 @@
 - `tools/`: 데이터 수집(Scraper) 및 가공 도구
 - `setup_survey_app.py`: 데이터를 병합하여 웹 앱용 파일을 생성하는 스크립트
 
+## 서비스 주소
+이 프로젝트는 다음 주소에서 직접 이용하실 수 있습니다:
+[https://horey205.github.io/cadastral_exam_pages/surveying_exam/](https://horey205.github.io/cadastral_exam_pages/surveying_exam/)
+
 ## 시작하기
-`index.html` 파일을 브라우저에서 열면 바로 실행 가능합니다.
+- **웹에서 바로 실행:** 위의 서비스 주소로 접속하세요.
+- **로컬에서 실행:** `index.html` 파일을 브라우저에서 열면 바로 실행 가능합니다.
 (로그인이 필요한 경우 ID: `user`, PW: `user2685`를 사용하세요.)
 
 ## 데이터 업데이트 방법
