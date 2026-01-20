@@ -100,6 +100,17 @@ function showQuestion() {
     document.getElementById('curr-num').innerText = q.num;
     document.getElementById('q-text').innerText = q.text;
 
+    // Date Info extraction
+    const dateElem = document.getElementById('q-date');
+    if (dateElem) {
+        let dateStr = "";
+        if (q.source && q.source.includes('(')) {
+            const match = q.source.match(/\((.*?)\)/);
+            dateStr = match ? match[1] : "";
+        }
+        dateElem.innerText = dateStr;
+    }
+
     // Progress
     const progress = (currentIndex / currentQuiz.length) * 100;
     document.getElementById('progress-fill').style.width = `${progress}%`;
