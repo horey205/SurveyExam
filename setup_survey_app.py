@@ -45,7 +45,7 @@ if os.path.exists(DATA_SOURCE_DIR):
                     # Scraper answer: 0-based index -> App answer: 1-based index (needs verification, default +1)
                     # Note: 기타.json sample had answer:3 for 4 options. So 0-based.
                     try:
-                        ans = int(item.get('answer', 0)) + 1
+                        ans = int(item.get('answer', 1))
                     except:
                         ans = 1
                     

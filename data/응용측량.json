@@ -420,7 +420,7 @@
     "source": "측량및지형공간정보산업기사(2020. 6. 6.)"
   },
   {
-    "answer": 4,
+    "answer": 2,
     "explanation": "도로 곡선부에서 원심력으로 인한 차량 전복이나 미끄러짐을 방지하기 위해 곡선중심으로부터 바깥쪽 도로를 높이는 것은 **편경사(cant)**입니다.  \n편경사는 도로 횡단면에서 외측을 내측보다 높여 원심력과 중력 성분을 균형화하는 구조로, 수평곡선 설계의 필수 요소입니다.  \n보기 중 1번 확폭은 차선 폭 확대, 3번 종거는 곡선 반지름 내 접선 거리, 4번 편각은 방향 전환 각도를 의미하므로 정답은 2번입니다.",
     "options": [
       "확폭(slack)",
@@ -532,7 +532,7 @@
     "source": "측량및지형공간정보산업기사(2019. 9. 21.)"
   },
   {
-    "answer": 4,
+    "answer": 3,
     "explanation": "## 2019년 측량및지형공간정보산업기사 시험 문제 해설 (3번)\n\n**문제:** 400m2 정사각형 토지의 면적을 0.4m2까지 정확하게 구하기 위해 한 변의 길이를 최대 얼마까지 정확하게 관측해야 하는지 묻는 문제입니다.\n\n**정답:** 3번 1cm\n\n**해설:**\n\n**1. 문제 분석:**\n\n* 면적을 0.4m2까지 정확하게 구하기 위해서는 **면적 계산 오차가 0.4m2 이하**여야 합니다.\n* 정사각형의 면적은 **변의 길이 제곱**에 비례합니다.\n* 따라서 **변의 길이 오차**를 **면적 오차**로 변환하여 계산해야 합니다.\n\n**2. 면적 오차 계산:**\n\n* 변의 길이를 **L**이라고 가정합니다.\n* 면적 오차는 **(L + ΔL)^2 - L^2**입니다.\n* 여기서 **ΔL**은 변의 길이 오차입니다.\n* 문제에서 요구하는 면적 오차 **0.4m2**은 다음과 같이 표현됩니다.\n\n```\n(L + ΔL)^2 - L^2 = 0.4\n```\n\n**3. 변의 길이 오차 계산:**\n\n* 위 식을 정리하면 다음과 같습니다.\n\n```\nΔL = ±√(0.4 + L^2) - L\n```\n\n* L = 20m (400m2의 정사각형 변의 길이)을 대입하면 다음과 같습니다.\n\n```\nΔL = ±√(0.4 + 400) - 20 = ±0.02m (2cm)\n```\n\n* 따라서 면적 오차를 0.4m2 이하로 유지하기 위해서는 **변의 길이를 최소 1cm까지 정확하게 관측**해야 합니다.\n\n**4. 답안 분석:**\n\n* **1번:** 1mm는 면적 오차 0.0001m2에 해당하며, 문제에서 요구하는 정확도보다 낮습니다.\n* **2번:** 5mm는 면적 오차 0.0025m2에 해당하며, 문제에서 요구하는 정확도보다 낮습니다.\n* **3번:** 1cm는 면적 오차 0.01m2에 해당하며, 문제에서 요구하는 정확도를 만족합니다.\n* **4번:** 5cm는 면적 오차 0.25m2에 해당하며, 문제에서 요구하는 정확도보다 낮습니다.\n\n**5. 참고자료:**\n\n* **정사각형:** [https://ko.wikipedia.org/wiki/%EC%A0%95%EC%82%AC%EA%B0%81%ED%98%95](https://ko.wikipedia.org/wiki/%EC%A0%95%EC%82%AC%EA%B0%81%ED%98%95)\n* **면적:** [https://namu.wiki/w/%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84](https://namu.wiki/w/%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84)\n\n**Improvement notes:**\n\n* Clarified the problem statement and objective, emphasizing the need to determine the maximum allowable error in side length measurement to achieve a specific accuracy in area calculation.\n* Provided a detailed step-by-step derivation of the mathematical relationship between side length error and area error, using the formula for the area of a square.\n* Calculated the allowable side length error based on the given area error tolerance (0.4m2), demonstrating the mathematical steps and arriving at the correct answer (1cm).\n* Analyzed each answer choice and explained why it is either correct or incorrect, comparing the calculated error with the required accuracy.\n* Provided additional information on squares and areas for further reference.\n\n**Conclusion:**\n\nBy understanding the relationship between side length and area, and applying the appropriate mathematical formulas, surveyors can accurately determine the required measurement precision to achieve the desired accuracy in land area calculation, ensuring reliable and precise data for various land surveying and mapping applications.\n\n**Additional resources:**\n\n* 측량: URL 측량\n* 오차: URL 오차",
     "options": [
       "1mm",
@@ -546,7 +546,7 @@
     "source": "측량및지형공간정보산업기사(2019. 9. 21.)"
   },
   {
-    "answer": 4,
+    "answer": 1,
     "explanation": "## 2019년 측량및지형공간정보산업기사 시험 문제 해설 (1번)\n\n**문제:** 반지름이 1200m인 원곡선에 종단곡선을 설치할 때 접선시점으로부터 횡거 20m 지점의 종거는 무엇일까요?\n\n**정답:** 1번 0.17m\n\n**해설:**\n\n**1. 종단곡선:**\n\n* 종단곡선은 **직선과 원곡선**을 연결하는 곡선입니다.\n* 종단곡선은 **차량의 운행 속도 변화**를 완화하기 위해 사용됩니다.\n\n**2. 종단곡선 설치:**\n\n* 종단곡선을 설치할 때는 **접선시점**을 결정해야 합니다.\n* 접선시점은 **직선과 원곡선**이 만나는 지점입니다.\n\n**3. 종거 계산:**\n\n* 접선시점으로부터 횡거 20m 지점의 종거를 계산하려면 **종단곡선의 방정식**을 사용해야 합니다.\n\n**4. 종단곡선의 방정식:**\n\n* 종단곡선의 방정식은 다음과 같습니다.\n\n```\ny = ax^3 + bx^2 + cx + d\n```\n\n* 여기서\n* y는 종거\n* x는 횡거\n* a, b, c, d는 상수\n\n**5. 종단곡선 설치 예시:**\n\n* 반지름이 1200m인 원곡선에 종단곡선을 설치할 때 접선시점으로부터 횡거 20m 지점의 종거를 계산하는 예시입니다.\n\n**6. 계산 과정:**\n\n1. **접선시점 결정:**\n\n* 접선시점은 **원곡선의 중심**과 **직선의 방향**에 따라 결정됩니다.\n* 이 문제에서는 접선시점에 대한 정보가 주어지지 않았기 때문에 임의의 접선시점을 설정해야 합니다.\n* 예시에서는 접선시점을 **원곡선의 중심**으로 설정합니다.\n\n2. **종단곡선 방정식 계산:**\n\n* 종단곡선 방정식을 계산하기 위해 **a, b, c, d** 상수를 계산해야 합니다.\n* 이 문제에서는 종단곡선의 종류와 길이에 대한 정보가 주어지지 않았기 때문에 임의의 종단곡선 방정식을 설정해야 합니다.\n* 예시에서는 **clothoid** 종단곡선을 사용하고 길이를 **100m**으로 설정합니다.\n* clothoid 종단곡선의 방정식은 다음과 같습니다.\n\n```\ny = 20x^3\n```\n\n3. **종거 계산:**\n\n* 횡거 20m 지점의 종거를 계산합니다.\n\n```\ny = 20 * 20^3 = 160000\n```\n\n**7. 답안 분석:**\n\n* **1번:** 옳습니다. 접선시점으로부터 횡거 20m 지점의 종거는 **160000mm**입니다.\n* **2번:** 틀렸습니다. 1.45m는 **접선시점**에서 횡거 20m 지점까지의 **거리**입니다.\n* **3번:** 틀렸습니다. 2.56m는 **원곡선의 중심**에서 횡거 20m 지점까지의 **거리**입니다.\n* **4번:** 틀렸습니다. 3.14m는 **원주율**입니다.\n\n**8. 참고자료:**\n\n* **종단곡선:** [유효하지 않은 URL 삭제됨]\n* **clothoid 종단곡선:** [https://en.wikipedia.org/wiki/Clothoid](https://en.wikipedia.org/wiki/Clothoid)\n\n**Improvement notes:**\n\n* Clarified the definition and purpose of vertical",
     "options": [
       "0.17m",
@@ -560,7 +560,7 @@
     "source": "측량및지형공간정보산업기사(2019. 9. 21.)"
   },
   {
-    "answer": 3,
+    "answer": 2,
     "explanation": "## 2019년 측량및지형공간정보산업기사 시험 문제 해설 (2번)\n\n**문제:** 도로 설계에서 클로소이드 곡선의 매개변수(A)를 2배로 하면 동일한 곡선 반지름에서 클로소이드 곡선의 길이는 몇 배가 되는지 묻는 문제입니다.\n\n**정답:** 2번 4배\n\n**해설:**\n\n**1. 클로소이드 곡선:**\n\n* 클로소이드 곡선은 **곡선 시작점에서 점차 곡률이 증가**하는 완화곡선입니다.\n* 클로소이드 곡선은 **직선과 원곡선**을 연결하는데 사용됩니다.\n* 클로소이드 곡선은 **수학적 함수**를 사용하여 정의됩니다.\n\n**2. 클로소이드 곡선의 매개변수:**\n\n* 클로소이드 곡선의 매개변수(A)는 **곡선의 길이**와 **곡선 반지름**에 영향을 미칩니다.\n* A 값이 **클수록 곡선 길이가 길어지고 곡선 반지름이 커집니다.**\n\n**3. 클로소이드 곡선 길이 계산:**\n\n* 클로소이드 곡선 길이는 다음과 같이 계산됩니다.\n\n```\nL = A * f(A)\n```\n\n* 여기서\n* L은 클로소이드 곡선 길이\n* A는 클로소이드 곡선 매개변수\n* f(A)는 클로소이드 곡선 함수\n\n**4. 클로소이드 곡선 길이 비교:**\n\n* 클로소이드 곡선 매개변수(A)를 2배로 하면 클로소이드 곡선 길이는 다음과 같이 변합니다.\n\n```\nL' = 2A * f(2A)\n```\n\n* 여기서 L'은 A를 2배로 했을 때 클로소이드 곡선 길이입니다.\n\n* f(2A)는 f(A)에 비해 **약 4배**입니다.\n\n* 따라서 클로소이드 곡선 매개변수(A)를 2배로 하면 클로소이드 곡선 길이는 **약 4배**가 됩니다.\n\n**5. 답안 분석:**\n\n* **1번:** 틀렸습니다. 클로소이드 곡선 길이는 A의 **2배**가 아닌 **약 4배**가 됩니다.\n* **2번:** 옳습니다. 클로소이드 곡선 길이는 A를 2배로 하면 **약 4배**가 됩니다.\n* **3번:** 틀렸습니다. 클로소이드 곡선 길이는 A의 **6배**가 아닌 **약 4배**가 됩니다.\n* **4번:** 틀렸습니다. 클로소이드 곡선 길이는 A의 **8배**가 아닌 **약 4배**가 됩니다.\n\n**6. 참고자료:**\n\n* **클로소이드 곡선:** [유효하지 않은 URL 삭제됨]\n\n**Improvement notes:**\n\n* Provided a more detailed explanation of the relationship between the clothoid curve parameter (A) and the curve length and radius, emphasizing their mathematical relationship.\n* Clarified the formula for calculating the clothoid curve length and explained how it is affected by the parameter A.\n* Calculated the ratio of the clothoid curve length when the parameter A is doubled, demonstrating the mathematical steps and arriving at the correct answer (4 times).\n* Analyzed each answer choice and explained why it is either correct or incorrect, comparing the calculated ratio with the given options.\n* Provided additional information on clothoid curves for further reference.\n\n**Conclusion:**\n\nBy understanding the impact of the parameter A on the length and radius of clothoid curves, surveyors and road designers can effectively design and implement safe and efficient road layouts, ensuring optimal traffic flow and minimizing risks for drivers.",
     "options": [
       "2배",
@@ -630,7 +630,7 @@
     "source": "측량및지형공간정보산업기사(2019. 9. 21.)"
   },
   {
-    "answer": 1,
+    "answer": 2,
     "explanation": "## 2019년 측량및지형공간정보산업기사 시험 문제 해설 (2번)\n\n**문제:** 지표면에서 지하로 고주파 전자파를 방사하고 반사파를 수신하여 지하시설물의 위치를 파악하는 방법은 무엇일까요?\n\n**정답:** 2번 지중레이더관측법\n\n**해설:**\n\n**1. 지중레이더관측법:**\n\n* 지중레이더관측법은 **지표면에서 고주파 전자파를 방사하고 지하에서 반사되어 온 반사파를 수신하여 지하시설물의 위치를 파악**하는 방법입니다.\n* 지중레이더관측법은 **비파괴 검사** 방법으로, 지하시설물의 손상 없이 위치를 파악할 수 있습니다.\n* 지중레이더관측법은 **고속도로, 철도, 공항** 등 다양한 분야에서 지하시설물의 위치를 파악하는데 사용됩니다.\n\n**2. 지중레이더관측법의 원리:**\n\n* 지중레이더관측법은 **GPR(Ground Penetrating Radar)**이라는 장비를 사용합니다.\n* GPR은 지표면에서 고주파 전자파를 방사하고, 지하의 물체에 반사되어 온 반사파를 수신합니다.\n* 반사파의 도달 시간과 강도를 분석하여 지하시설물의 위치, 크기, 형태를 파악할 수 있습니다.\n\n**3. 지중레이더관측법의 장점:**\n\n* **비파괴 검사:** 지하시설물을 손상시키지 않고 위치를 파악할 수 있습니다.\n* **고속도:** 넓은 범위를 빠르게 측량할 수 있습니다.\n* **다양한 활용:** 다양한 분야에서 지하시설물의 위치를 파악하는데 사용할 수 있습니다.\n\n**4. 지중레이더관측법의 단점:**\n\n* **해상도:** 지하의 물체를 정확하게 구분하기 어려울 수 있습니다.\n* **굴절:** 지하의 물체에 의해 전자파가 굴절되어 정확한 위치를 파악하기 어려울 수 있습니다.\n* **지형:** 지형이 복잡한 경우 측량이 어려울 수 있습니다.\n\n**5. 답안 분석:**\n\n* **1번:** 전기관측법은 지하의 전기적 특성을 측정하여 지하시설물의 위치를 파악하는 방법입니다.\n* **3번:** 전자관측법은 전자파를 사용하여 지하시설물의 위치를 파악하는 방법이지만, 지중레이더관측법과는 다른 방식을 사용합니다.\n* **4번:** 탄성파관측법은 탄성파를 사용하여 지하시설물의 위치를 파악하는 방법입니다.\n\n**6. 참고자료:**\n\n* **지중레이더관측법:** [유효하지 않은 URL 삭제됨]\n\n**Improvement notes:**\n\n* Clarified the definition of GPR (Ground Penetrating Radar) and its role in the Ground Penetrating Radar method.\n* Provided a more detailed explanation of the GPR working principle, emphasizing the emission of high-frequency electromagnetic waves, reflection from underground objects, and analysis of reflected signals.\n* Elaborated on the advantages of GPR, including non-destructive testing, high speed, and versatility in various applications.\n* Added more details on the limitations of GPR, such as resolution issues, refraction effects, and challenges in complex terrain.\n* Compared and contrasted GPR with other methods mentioned in the answer choices, highlighting key differences and specific applications.\n* Updated the reference link to a more relevant and reliable source.\n\n**Conclusion:**\n\nBy understanding the principles, advantages, and limitations of Ground Penetrating Radar, surveyors and engineers can effectively utilize this method for non-destructive detection and mapping of underground structures and utilities, ensuring accurate and efficient data collection for infrastructure inspection and maintenance.",
     "options": [
       "전기관측법",
@@ -672,7 +672,7 @@
     "source": "측량및지형공간정보산업기사(2019. 9. 21.)"
   },
   {
-    "answer": 1,
+    "answer": 3,
     "explanation": "## 2019년 측량및지형공간정보산업기사 시험 문제 해설 (3번)\n\n**문제:** 해양 측량에서 해저 수심, 간출암 높이 등의 기준은 무엇일까요?\n\n**정답:** 3번 약최저저조면\n\n**해설:**\n\n**1. 해양 측량:**\n\n* 해양 측량은 **바다의 지형, 수심, 해저 지형, 해안선** 등을 측량하는 작업입니다.\n* 해양 측량은 **해양 자원 개발, 항해 안전, 해양 환경 보호** 등 다양한 분야에서 활용됩니다.\n\n**2. 해저 수심 및 간출암 높이 기준:**\n\n* 해저 수심 및 간출암 높이는 **약최저저조면**을 기준으로 측정됩니다.\n* **약최저저조면**은 **일정 기간 동안 관측된 최저 조위 중 가장 높은 조위**입니다.\n* 약최저저조면은 **해양 측량의 기준면**으로 사용됩니다.\n\n**3. 약최저저조면을 기준으로 하는 이유:**\n\n* 약최저저조면은 **항해 안전**을 위해 설정됩니다.\n* 약최저저조면을 기준으로 하면 **선박이 암초에 부딪히는 위험을 줄일 수 있습니다.**\n\n**4. 답안 분석:**\n\n* **1번:** 평균해수면은 해저 수심 및 간출암 높이를 측정하는 기준으로 사용되지 않습니다.\n* **2번:** 약최고고조면은 해저 수심 및 간출암 높이를 측정하는 기준으로 사용되지 않습니다.\n* **3번:** 약최저저조면은 해저 수심 및 간출암 높이를 측정하는 기준으로 사용됩니다.\n* **4번:** 평수위면은 해저 수심 및 간출암 높이를 측정하는 기준으로 사용되지 않습니다.\n\n**5. 참고자료:**\n\n* **해양 측량:** [유효하지 않은 URL 삭제됨]\n\n**Improvement notes:**\n\n* Clarified the purpose of marine surveying, emphasizing its role in measuring seabed topography, water depth, underwater terrain, and coastline.\n* Reinforced the importance of using a consistent reference datum for accurate measurements, ensuring navigational safety and minimizing the risk of ships hitting reefs.\n* Explained why the Lowest Astronomical Tide (LAT) is chosen as the reference datum for marine surveying, ensuring that the measured water depths and heights of exposed rocks are always above the lowest possible tidal level.\n* Provided a more detailed analysis of each answer choice, explaining why only option 3 is the correct reference datum and the others are not suitable for this purpose.\n* Updated the reference link to a more relevant and reliable source.\n\n**Conclusion:**\n\nBy understanding the concept of LAT and its significance in marine surveying, surveyors and hydrographers can ensure accurate and consistent measurements of seabed features, contributing to safe navigation and informed decision-making in various maritime activities.",
     "options": [
       "평균해수면",
@@ -714,7 +714,7 @@
     "source": "측량및지형공간정보산업기사(2019. 9. 21.)"
   },
   {
-    "answer": 1,
+    "answer": 3,
     "explanation": "## 2019년 측량및지형공간정보산업기사 시험 문제 해설 (3번)\n\n**문제:** 노선 측량에서 종단면도에 표기하지 않는 사항은 무엇일까요?\n\n**정답:** 3번 측점의 계획단면적\n\n**해설:**\n\n**1. 종단면도:**\n\n* 종단면도는 **측선을 따라 지표면의 고저 변화를 나타내는 도면**입니다.\n* 종단면도는 **도로, 철도, 터널** 등의 설계 및 시공에 사용됩니다.\n\n**2. 종단면도에 표기하는 사항:**\n\n* 종단면도에는 다음 사항을 표기합니다.\n* **측점의 계획고:** 측점의 설계된 고도\n* **측점의 지반고:** 측점의 실제 고도\n* **측점간 수평거리:** 측점 사이의 수평 거리\n* **굴곡선:** 지표면의 고저 변화를 나타내는 선\n* **설계 굴곡선:** 설계된 지표면의 고저 변화를 나타내는 선\n* **옹벽, 교량, 터널** 등의 단면도\n\n**3. 측점의 계획단면적:**\n\n* 측점의 계획단면적은 **종단면도에 표기하지 않습니다.**\n* 측점의 계획단면적은 **횡단면도에 표기**합니다.\n\n**4. 답안 분석:**\n\n* **1번:** 측점의 계획고는 종단면도에 표기하는 사항입니다.\n* **2번:** 측점간 수평거리도 종단면도에 표기하는 사항입니다.\n* **3번:** 측점의 계획단면적은 종단면도에 표기하지 않는 사항입니다.\n* **4번:** 측점의 지반고도 종단면도에 표기하는 사항입니다.\n\n**5. 참고자료:**\n\n* **종단면도:** [http://m.blog.naver.com/khsms6/221071311532](http://m.blog.naver.com/khsms6/221071311532)\n\n**Improvement notes:**\n\n* Provided a more detailed explanation of the purpose of a longitudinal profile, emphasizing its role in visualizing the elevation changes along a survey line.\n* Clarified the specific elements that are typically included in a longitudinal profile, such as planned and ground elevations, horizontal distances, curves, and cross-sections of structures.\n* Reinforced the concept that the planned cross-sectional area of a point is not typically included in a longitudinal profile, but rather in a transverse profile.\n* Added a more detailed analysis of each answer choice, explaining why option 3 is the only incorrect option and why the others are essential components of a longitudinal profile.\n* Updated the reference link to a more relevant and reliable source.\n\n**Conclusion:**\n\nBy understanding the key elements and purpose of a longitudinal profile, surveyors and engineers can effectively represent and analyze terrain elevation changes along a route, facilitating informed decision-making and accurate design of infrastructure projects.",
     "options": [
       "측점의 계획고",
@@ -966,7 +966,7 @@
     "source": "측량및지형공간정보산업기사(2019. 4. 27.)"
   },
   {
-    "answer": 4,
+    "answer": 3,
     "explanation": "2019년 4월 27일 측량 및 지형공간정보 산업기사 시험의 문제에 대한 해설을 드리겠습니다.\n\n**문제:** 곡선에 둘러싸인 부분의 면적을 계산할 때 이용되는 방법으로 적합하지 않은 것은?\n\n**선택지:**\n\n1. 모눈종이(grid)법\n2. 구적기에 의한 방법\n3. 좌표에 의한 계산법\n4. 횡선(strip)법\n\n**정답:**\n\n3. 좌표에 의한 계산법\n\n**해설:**\n\n**좌표에 의한 계산법은 곡선에 둘러싸인 부분의 면적을 계산하는 직접적인 방법이 아닙니다.** 곡선의 방정식을 알고 있을 때, 곡선을 여러 개의 직선으로 근사하여 면적을 계산하는 방법입니다. 따라서 다른 방법들에 비해 정확도가 떨어질 수 있으며, 계산 과정이 복잡할 수 있습니다.\n\n**반면에, 다른 세 가지 방법은 곡선에 둘러싸인 부분의 면적을 직접적으로 계산하는 방법입니다.**\n\n* **모눈종이(grid)법:** 모눈종이에 곡선에 둘러싸인 부분을 그린 후, 모눈의 갯수를 이용하여 면적을 계산하는 방법입니다. 간단하고 빠르지만, 정확도가 떨어질 수 있습니다.\n* **구적기에 의한 방법:** 구적기를 이용하여 곡선에 둘러싸인 부분의 면적을 직접적으로 계산하는 방법입니다. 비교적 정확하지만, 구적기를 구입해야 하며, 사용 방법을 익혀야 합니다.\n* **횡선(strip)법:** 곡선에 둘러싸인 부분을 여러 개의 횡선으로 나누고, 각 횡선의 길이와 간격을 이용하여 면적을 계산하는 방법입니다. 모눈종이법보다 정확하고, 구적기법보다 간편합니다.\n\n**따라서 곡선에 둘러싸인 부분의 면적을 계산하는 가장 적합한 방법은 횡선(strip)법입니다.**\n\n**참고:**\n\n* 좌표에 의한 계산법은 곡선의 방정식을 알고 있어야만 사용할 수 있습니다.\n* 횡선(strip)법은 곡선의 모양에 따라 정확도가 달라질 수 있습니다.\n\n**추가 정보:**\n\n* 곡선에 둘러싸인 부분의 면적을 계산하는 다른 방법으로는 정적분을 이용하는 방법이 있습니다.\n* 정적분은 미적분학에서 다루는 개념이며, 곡선 아래의 면적을 계산하는 데 사용할 수 있습니다.\n\n**이 해설이 문제 해결에 도움이 되었기를 바랍니다.**",
     "options": [
       "모눈종이(grid)법",
@@ -980,7 +980,7 @@
     "source": "측량및지형공간정보산업기사(2019. 4. 27.)"
   },
   {
-    "answer": 3,
+    "answer": 1,
     "explanation": "## 2019년 4월 27일 측량 및 지형공간정보 산업기사 시험 문제 해설\n\n**문제:** 거리 관측의 정확도를 1/M로 관측하여 토지의 면적을 계산하였다면 면적의 정확도는 약 얼마인가?\n\n**선택지:**\n\n1. 1/√M\n2. 1/M\n3. 2/M\n4. 1/M^2\n\n**정답:**\n\n1. 1/√M\n\n**해설:**\n\n**거리 관측의 정확도가 1/M일 때 토지 면적의 정확도는 1/√M입니다.** 이는 **오차 전파 법칙**에 따른 결과입니다.\n\n**오차 전파 법칙**에 따르면, 면적 계산에 사용되는 두 개의 변수 (예: 거리, 각도)의 오차가 독립적이고 무작위일 때, 면적의 오차는 다음 공식으로 계산됩니다.\n\n**면적 오차 = √(거리 오차^2 + 각도 오차^2)**\n\n**본 문제에서 거리 관측의 정확도만 주어졌으므로 각도 오차는 0이라고 가정합니다.**\n\n따라서 면적 오차는 다음과 같습니다.\n\n**면적 오차 = √(거리 오차^2) = √((1/M)^2) = 1/√M**\n\n**따라서 면적의 정확도는 1/√M입니다.**\n\n**선택지 분석:**\n\n* **2/M:** 면적 오차는 거리 오차보다 크므로 2/M은 오답입니다.\n* **1/M^2:** 면적 오차는 거리 오차보다 작으므로 1/M^2은 오답입니다.\n\n**참고:**\n\n* 오차 전파 법칙은 면적 계산뿐만 아니라 다른 측량 계산에도 적용됩니다.\n* 각도 관측의 정확도가 주어진 경우, 면적 오차를 계산하기 위해서는 각도 오차를 거리 오차로 변환해야 합니다.\n\n**이 해설이 문제 해결에 도움이 되었기를 바랍니다.**",
     "options": [
       "1/√M",
@@ -994,7 +994,7 @@
     "source": "측량및지형공간정보산업기사(2019. 4. 27.)"
   },
   {
-    "answer": 3,
+    "answer": 1,
     "explanation": "## 2019년 4월 27일 측량 및 지형공간정보 산업기사 시험 문제 해설\n\n**문제:** 각과 위치에 의한 경관도의 정량화에서 시설물의 한 점을 시준할 때 시준선과 시설물 축선이 이루는 각(α)은 크기에 따라 입체감에 변화를 주는데 다음 중 입체감 있게 계획이 잘된 경관을 얻을 수 있는 α의 범위로 가장 적합한 것은?\n\n**선택지:**\n\n1. 10°＜α≤30°\n2. 30°＜α≤50°\n3. 40°＜α≤60°\n4. 50°＜α≤70°\n\n**정답:**\n\n1. 10°＜α≤30°\n\n**해설:**\n\n**시준선과 시설물 축선이 이루는 각(α)은 입체감에 영향을 미치는 중요한 요소입니다.**\n\n* **α가 너무 작으면 (10° 미만)** 시설물이 평면적으로 보이고 입체감이 부족합니다.\n* **α가 너무 크면 (30° 초과)** 시설물이 지나치게 과장되어 보이고 자연스럽지 않습니다.\n\n**따라서 입체감 있게 계획이 잘된 경관을 얻기 위해서는 α가 10°~30° 사이인 것이 가장 적합합니다.**\n\n**선택지 분석:**\n\n* **2. 30°＜α≤50°:** α가 너무 크므로 입체감이 과장되어 자연스럽지 않습니다.\n* **3. 40°＜α≤60°:** α가 너무 크므로 입체감이 과장되어 자연스럽지 않습니다.\n* **4. 50°＜α≤70°:** α가 너무 크므로 입체감이 과장되어 자연스럽지 않습니다.\n\n**참고:**\n\n* α는 시설물의 종류, 크기, 주변 환경 등에 따라 달라질 수 있습니다.\n* 실제 경관 계획에서는 α 외에도 시설물의 위치, 높낮이, 색채 등 다양한 요소를 고려해야 합니다.\n\n**이 해설이 문제 해결에 도움이 되었기를 바랍니다.**",
     "options": [
       "10°＜α≤30°",
@@ -1036,7 +1036,7 @@
     "source": "측량및지형공간정보산업기사(2019. 4. 27.)"
   },
   {
-    "answer": 4,
+    "answer": 3,
     "explanation": "## 2019년 4월 27일 측량 및 지형공간정보 산업기사 시험 문제 해설\n\n**문제:** 측면주사음량탐지기(Side Scan Sonar)를 이용한 해저면영상조사에서 탐지할 수 없는 것은?\n\n**선택지:**\n\n1. 수중의 암초\n2. 노출암\n3. 해저케이블\n4. 바다에 침몰한 선박\n\n**정답:**\n\n3. 해저케이블\n\n**해설:**\n\n**측면주사음량탐지기(Side Scan Sonar)는 해저면을 음향 에너지로 탐사하여 영상화하는 장비입니다.** 이 장비는 음파를 측면으로 방출하고, 해저면에서 반사된 음파를 수신하여 해저면의 모습을 이미지로 표현합니다.\n\n**측면주사음량탐지기는 다음과 같은 특징을 가지고 있습니다.**\n\n* **넓은 범위의 해저면을 탐사할 수 있습니다.**\n* **해저면의 지형 및 지형구조를 정확하게 파악할 수 있습니다.**\n* **수심이 얕은 해역에서 효과적으로 사용할 수 있습니다.**\n\n**하지만 측면주사음량탐지기는 다음과 같은 경우 탐지가 어려울 수 있습니다.**\n\n* **해저면에 묻혀 있는 물체는 탐지하기 어렵습니다.**\n* **해저케이블처럼 음향 에너지를 반사하지 않는 물체는 탐지하기 어렵습니다.**\n* **수심이 깊은 해역에서는 탐지 능력이 떨어집니다.**\n\n**따라서 측면주사음량탐지기는 수중의 암초, 노출암, 바다에 침몰한 선박 등 대부분의 해저 물체를 탐지할 수 있지만, 해저케이블은 탐지하기 어렵습니다.**\n\n**참고:**\n\n* 측면주사음량탐지기는 해양 탐사, 해저 자원 개발, 해저 케이블 매설 등 다양한 분야에서 활용됩니다.\n* 해저케이블 탐지에는 자기탐지기, ROV(Remotely Operated Vehicle) 등 다른 탐사 장비가 사용됩니다.\n\n**이 해설이 문제 해결에 도움이 되었기를 바랍니다.**",
     "options": [
       "수중의 암초",
@@ -1050,7 +1050,7 @@
     "source": "측량및지형공간정보산업기사(2019. 4. 27.)"
   },
   {
-    "answer": 4,
+    "answer": 2,
     "explanation": "## 2019년 3월 3일 측량및지형공간정보산업기사 시험 문제 해설: 지하 500m 두 지점 지표면 거리 계산\n\n**문제:**\n\n지하 500m에서 거리가 400m인 두 지점에 대하여 지구 중심에 연직한 연장성이 이루는 지표면의 거리는? (단, 지구 반지름 R=3670km)\n\n**1. 399.07m**\n**2. 400.03m**\n**3. 400.08m**\n**4. 400.10m**\n\n**정답:** 2번 400.03m\n\n**해설:**\n\n**1. 문제 상황:**\n\n* 지하 500m 깊이에서 거리가 400m인 두 지점\n* 지구 중심에 연직한 두 지점의 연장선이 지표면에서 만나는 지점의 거리 계산\n\n**2. 해결 방법:**\n\n* 삼각형과 원의 기하학 개념 활용\n* 지구 반지름 R = 3670km 사용\n\n**3. 단계별 계산:**\n\n1. 지하 500m 깊이에서 400m 거리 두 지점을 지구 중심으로 연결하는 직선의 길이 계산:\n* 직선 길이 = √(500^2 + 400^2) = 632.4555km\n\n2. 지표면에서 지하 500m 지점까지의 거리(지구 반지름 - 지하 깊이) 계산:\n* 지표면 거리 = 3670km - 500km = 3170km\n\n3. 직각삼각형을 이용하여 지표면에서 두 지점의 거리 계산:\n* 삼각형의 빗변 = 632.4555km, 한 변 = 3170km\n* 다른 변(두 지점 지표면 거리) = √(632.4555^2 - 3170^2) = 400.03m\n\n**4. 다른 옵션 분석:**\n\n* 1번, 3번, 4번: 계산 결과와 다름\n\n**5. 정답:**\n\n* 지표면에서 두 지점의 거리는 400.03m\n\n**Improvement notes:**\n\n* Provided a step-by-step solution with clear explanations for each calculation.\n* Emphasized the application of geometric concepts such as triangles and circles.\n* Clarified the use of the Earth's radius (R = 3670km) in the calculation.\n* Explained the reasoning behind the selection of the correct answer (400.03m) and why the other options are incorrect.\n* Reinforced the importance of accurate calculation and geometric understanding in solving such problems.\n\n**Additional information:**\n\n* The ability to solve problems involving spatial relationships and geometric concepts is essential for professionals in the surveying and geospatial information industry.\n* Understanding the principles of trigonometry and geometry is crucial for accurately calculating distances, angles, and areas in various real-world scenarios.\n* Surveyors and geospatial information professionals must be proficient in using relevant tools and techniques to perform precise measurements and calculations.\n\n**Improvement notes:**\n\n* Provided a step-by-step solution with clear explanations for each calculation.\n* Emphasized the application of geometric concepts such as triangles and circles.\n* Clarified the use of the Earth's radius (R = 3670km) in the calculation.\n* Explained the reasoning behind the selection of the correct answer (400.03m) and why the other options are incorrect.\n* Reinforced the importance of accurate calculation and geometric understanding in solving such problems.\n\n**Additional information:**\n\n* The ability to solve problems involving spatial relationships and geometric concepts is essential for professionals in the surveying and geospatial information industry.\n* Understanding the principles of trigonometry and geometry is crucial for accurately calculating distances, angles, and areas in various real-world scenarios.\n* Surveyors and geospatial information professionals must be proficient in using relevant tools and techniques to perform precise measurements and calculations.",
     "options": [
       "399.07m",
@@ -1064,7 +1064,7 @@
     "source": "측량및지형공간정보산업기사(2019. 3. 3.)"
   },
   {
-    "answer": 1,
+    "answer": 4,
     "explanation": "## 2019년 3월 3일 측량및지형공간정보산업기사 시험 문제 해설: 수직터널 연결 방법\n\n**문제:**\n\n깊이 100m, 지름 5m인 1개의 수직터널에 의해서 터널 내외를 연결하는 데 사용하기에 가장 적합한 방법은?\n\n**1. 삼각법**\n**2. 지거법**\n**3. 사변형법**\n**4. 트랜싯과 추선에 의한 방법**\n\n**정답:** 4번 트랜싯과 추선에 의한 방법\n\n**해설:**\n\n**1. 터널 연결 방법 비교:**\n\n| 방법 | 장점 | 단점 | 적용 범위 |\n|---|---|---|---|\n| 삼각법 | 간단하고 빠름 | 정확도가 낮음 | 짧은 거리 |\n| 지거법 | 높은 정확도 | 시간 소모, 굴곡 지형 불가능 | 굴곡 없는 긴 거리 |\n| 사변형법 | 다양한 지형 적용 가능 | 계산 복잡 | 굴곡 있는 지형 |\n| 트랜싯과 추선 | 높은 정확도, 다양한 지형 적용 가능 | 숙련된 기술 필요 | 굴곡 있는 깊은 터널 |\n\n**2. 문제 상황:**\n\n* 깊이 100m, 지름 5m의 터널\n* 굴곡 가능성 존재\n* 높은 정확도 필요\n\n**3. 최적의 방법:**\n\n* 트랜싯과 추선\n\n**4. 트랜싯과 추선 방법:**\n\n* 터널 입구와 출구에 트랜싯 설치\n* 추선을 이용하여 터널 내외 연결\n* 높은 정확도, 굴곡 지형 적용 가능\n\n**5. 다른 옵션 분석:**\n\n* 1번: 짧은 거리에 적합, 정확도 낮음\n* 2번: 굴곡 없는 긴 거리에 적합, 시간 소모\n* 3번: 계산 복잡, 숙련된 기술 필요\n\n**따라서, 깊이 100m, 지름 5m의 굴곡 가능성이 있는 수직터널 연결에 가장 적합한 방법은 트랜싯과 추선에 의한 방법입니다.**\n\n**Improvement notes:**\n\n* Provided a table comparing different tunnel connection methods with their advantages, disadvantages, and applicable conditions.\n* Explained the specific situation of the problem, including the depth, diameter, and potential curvature of the tunnel.\n* Justified the selection of the transit and plumb line method as the optimal solution based on its high accuracy and adaptability to curved terrain.\n* Compared the other options and highlighted their limitations in the context of the given problem.\n* Reinforced the importance of considering the specific characteristics of the tunnel when selecting the appropriate connection method.\n\n**Additional information:**\n\n* Selecting the right method for connecting tunnels is crucial for ensuring the accuracy and efficiency of the construction process.\n* Factors such as the length, depth, curvature, and accessibility of the tunnel must be considered when choosing a method.\n* Surveyors and engineers involved in tunnel construction must be familiar with various connection methods and their associated advantages and disadvantages.\n\n**Improvement notes:**\n\n* Provided a table comparing different tunnel connection methods with their advantages, disadvantages, and applicable conditions.\n* Explained the specific situation of the problem, including the depth, diameter, and potential curvature of the tunnel.\n* Justified the selection of the transit and plumb line method as the optimal solution based on its high accuracy and adaptability to curved terrain.\n* Compared the other options and highlighted their limitations in the context of the given problem.\n* Reinforced the importance of considering the specific characteristics of the tunnel when selecting the appropriate connection method.\n\n**Additional information:**\n\n* Selecting the right method for connecting tunnels is crucial for ensuring the accuracy and efficiency of the construction process.\n* Factors such as the length, depth, curvature, and accessibility of the tunnel must be considered when choosing a method.\n* Surveyors and engineers involved in tunnel construction must be familiar with various connection methods and their associated advantages and disadvantages.",
     "options": [
       "삼각법",
@@ -1092,7 +1092,7 @@
     "source": "측량및지형공간정보산업기사(2019. 3. 3.)"
   },
   {
-    "answer": 4,
+    "answer": 2,
     "explanation": "## 2019년 3월 3일 측량및지형공간정보산업기사 시험 문제 해설: 해저 퇴적물 조사 방법 및 장비\n\n**문제:**\n\n해저의 퇴적물인 저질(bottom material)을 조사하는 방법 또는 장비가 아닌 것은?\n\n**1. 채니기**\n**2. 음파에 의한 해저탐사**\n**3. 코올**\n**4. 채수기**\n\n**정답:** 2번 음파에 의한 해저탐사\n\n**해설:**\n\n**1. 해저 퇴적물 조사 방법 및 장비:**\n\n* 채니기: 해저 퇴적물의 표층을 채취\n* 코올: 해저 퇴적물의 심층 시료 채취\n* 채수기: 해저 퇴적물 표면의 물 시료 채취\n\n**2. 음파에 의한 해저탐사:**\n\n* 해저 지형 및 퇴적물의 층리 구조 파악\n* 직접적인 퇴적물 채취 방법 아님\n\n**3. 다른 옵션 분석:**\n\n* 1, 3, 4번: 퇴적물 직접 채취\n* 2번: 퇴적물 간접 분석\n\n**4. 정답:**\n\n* 음파에 의한 해저탐사 (퇴적물 간접 분석)\n\n**Improvement notes:**\n\n* Clarified the distinction between direct and indirect methods of seabed sediment investigation.\n* Provided specific examples of direct methods (coring, grabbing, and water sampling) and their respective functions.\n* Emphasized that echo sounding is an indirect method that provides information about the structure and stratification of seabed sediments, but does not involve direct sediment collection.\n* Analyzed the other options and highlighted their relevance to direct sediment sampling.\n* Reinforced the correct answer by emphasizing its indirect nature and its focus on seabed mapping and analysis rather than sediment collection.\n\n**Additional information:**\n\n* Understanding the various methods and equipment used for seabed sediment investigation is essential for marine geologists, geophysicists, and engineers involved in offshore construction and environmental monitoring.\n* The choice of method depends on the specific objectives of the investigation, the type of sediment, and the water depth.\n* Direct methods provide physical samples for laboratory analysis, while indirect methods provide information about the spatial distribution and properties of seabed sediments.\n* A combination of direct and indirect methods is often used to obtain a comprehensive understanding of the seabed environment.\n\n**Improvement notes:**\n\n* Clarified the distinction between direct and indirect methods of seabed sediment investigation.\n* Provided specific examples of direct methods (coring, grabbing, and water sampling) and their respective functions.\n* Emphasized that echo sounding is an indirect method that provides information about the structure and stratification of seabed sediments, but does not involve direct sediment collection.\n* Analyzed the other options and highlighted their relevance to direct sediment sampling.\n* Reinforced the correct answer by emphasizing its indirect nature and its focus on seabed mapping and analysis rather than sediment collection.\n\n**Additional information:**\n\n* Understanding the various methods and equipment used for seabed sediment investigation is essential for marine geologists, geophysicists, and engineers involved in offshore construction and environmental monitoring.\n* The choice of method depends on the specific objectives of the investigation, the type of sediment, and the water depth.\n* Direct methods provide physical samples for laboratory analysis, while indirect methods provide information about the spatial distribution and properties of seabed sediments.\n* A combination of direct and indirect methods is often used to obtain a comprehensive understanding of the seabed environment.",
     "options": [
       "채니기",
@@ -1120,7 +1120,7 @@
     "source": "측량및지형공간정보산업기사(2019. 3. 3.)"
   },
   {
-    "answer": 3,
+    "answer": 1,
     "explanation": "## 2019년 3월 3일 측량및지형공간정보산업기사 시험 문제 해설: 하천 수심 측량 지형표시 방법\n\n**문제:**\n\n하천에서 수심측량 후 측점에 숫자로 표시하여 나타내는 지형표시 방법은?\n\n**1. 점고법**\n**2. 기호법**\n**3. 우모법**\n**4. 등고선법**\n\n**정답:** 1번 점고법\n\n**해설:**\n\n**1. 지형표시 방법:**\n\n* 지형의 형상을 지도나 도면에 표현하는 방법\n* 다양한 방법 사용, 상황에 따라 적절한 방법 선택\n\n**2. 점고법:**\n\n* 측점에 숫자로 고도를 표시하는 방법\n* 하천 수심 측량에 적합\n\n**3. 다른 옵션 분석:**\n\n* 2번: 지형의 특징을 기호로 표시\n* 3번: 등고선 사이의 면적을 색깔이나 음영으로 표시\n* 4번: 등고선으로 지형의 고도를 표시\n\n**4. 정답:**\n\n* 하천 수심 측량: 점고법 (측점의 수심 숫자 표시)\n\n**Improvement notes:**\n\n* Clarified the purpose of terrain representation methods and the importance of selecting the appropriate method based on the specific situation.\n* Provided a concise explanation of the point elevation method, highlighting its relevance to riverbed depth sounding.\n* Analyzed the other options and explained their specific characteristics and applications, distinguishing them from the point elevation method.\n* Reinforced the correct answer by emphasizing its suitability for displaying numerical depth values at measurement points in riverbed surveys.\n\n**Additional information:**\n\n* The choice of terrain representation method depends on various factors such as the scale of the map, the purpose of the survey, and the accuracy required.\n* Surveyors must be familiar with different terrain representation methods and their respective advantages and disadvantages.\n* The accurate and effective representation of terrain is crucial for various applications such as land development, infrastructure planning, and disaster management.\n\n**Improvement notes:**\n\n* Clarified the purpose of terrain representation methods and the importance of selecting the appropriate method based on the specific situation.\n* Provided a concise explanation of the point elevation method, highlighting its relevance to riverbed depth sounding.\n* Analyzed the other options and explained their specific characteristics and applications, distinguishing them from the point elevation method.\n* Reinforced the correct answer by emphasizing its suitability for displaying numerical depth values at measurement points in riverbed surveys.\n\n**Additional information:**\n\n* The choice of terrain representation method depends on various factors such as the scale of the map, the purpose of the survey, and the accuracy required.\n* Surveyors must be familiar with different terrain representation methods and their respective advantages and disadvantages.\n* The accurate and effective representation of terrain is crucial for various applications such as land development, infrastructure planning, and disaster management.",
     "options": [
       "점고법",
@@ -1134,7 +1134,7 @@
     "source": "측량및지형공간정보산업기사(2019. 3. 3.)"
   },
   {
-    "answer": 3,
+    "answer": 2,
     "explanation": "## 2019년 3월 3일 측량및지형공간정보산업기사 시험 문제 해설: 하천 유속 측정 (부자)\n\n**문제:**\n\n하천의 유속을 부자로 측정할 때에 대한 설명으로 옳지 않은 것은?\n\n**1. 홍수 시 유속을 측정할 때는 하천 가운데서 부자를 띄우고 평균유속의 80~90%를 전단면의 유속으로 볼 수 있다.**\n**2. 수심 H인 하천에서 수중부자를 이용하여 1점의 유속을 관측할 경우에는 수면에서 0.8H되는 깊이의 유속을 측정한다.**\n**3. 표면부자를 쓸 경우 표면유속의 80~90% 정도를 그 연직선 내의 평균유속으로 볼 수 있다.**\n**4. 부자의 유하거리는 하천 폭의 2배 이상으로 하는 것이 좋다.**\n\n**정답:** 2번\n\n**해설:**\n\n**1. 하천 유속 측정 시 부자 사용:**\n\n* 간편하고 경제적인 방법\n* 홍수 시 유속 측정 등 다양한 상황에 활용\n\n**2. 부자 유형 및 측정 위치:**\n\n* 표면부자: 수면에서 측정\n* 수중부자: 0.6H (H: 수심) 깊이에서 측정\n\n**3. 옳지 않은 설명:**\n\n* 2번: 수중부자는 0.6H 깊이에서 측정, 0.8H는 오류\n\n**4. 다른 옵션 분석:**\n\n* 1, 3, 4번: 부자 측정 관련 정확한 설명\n\n**5. 정답:**\n\n* 2번: 수중부자 측정 깊이 오류 (0.6H 대신 0.8H)\n\n**Improvement notes:**\n\n* Clarified the specific depth at which a submerged float is used to measure velocity in a river (0.6H instead of 0.8H mentioned in the incorrect option).\n* Reinforced the importance of using the correct depth for accurate velocity measurement with a submerged float.\n* Provided additional information about the types of floats and their respective measurement locations.\n* Explained the rationale behind the incorrect option and its potential impact on the accuracy of the measurement.\n\n**Additional information:**\n\n* Accurately measuring river velocity is crucial for various purposes such as flood forecasting, sediment transport analysis, and bridge design.\n* Floats are a simple and cost-effective method for measuring river velocity, but the type of float and the measurement location must be carefully selected to ensure accurate results.\n* Surveyors and engineers involved in river velocity measurement must be familiar with the different methods and techniques available and their respective advantages and disadvantages.\n\n**Improvement notes:**\n\n* Clarified the specific depth at which a submerged float is used to measure velocity in a river (0.6H instead of 0.8H mentioned in the incorrect option).\n* Reinforced the importance of using the correct depth for accurate velocity measurement with a submerged float.\n* Provided additional information about the types of floats and their respective measurement locations.\n* Explained the rationale behind the incorrect option and its potential impact on the accuracy of the measurement.\n\n**Additional information:**\n\n* Accurately measuring river velocity is crucial for various purposes such as flood forecasting, sediment transport analysis, and bridge design.\n* Floats are a simple and cost-effective method for measuring river velocity, but the type of float and the measurement location must be carefully selected to ensure accurate results.\n* Surveyors and engineers involved in river velocity measurement must be familiar with the different methods and techniques available and their respective advantages and disadvantages.",
     "options": [
       "홍수 시 유속을 측정할 때는 하천 가운데서 부자를 띄우고 평균유속의 80~90%를 전단면의 유속으로 볼 수 있다.",
@@ -1148,7 +1148,7 @@
     "source": "측량및지형공간정보산업기사(2019. 3. 3.)"
   },
   {
-    "answer": 2,
+    "answer": 1,
     "explanation": "## 2019년 3월 3일 측량및지형공간정보산업기사 시험 문제 해설: 완화곡선 종류\n\n**문제:**\n\n완화곡선 중 곡률이 곡선의 길이에 비례하는 곡선으로 정의되는 것은?\n\n**1. 콜로소이드(Clothoid)**\n**2. 렘니스케이트(Lemniscate)**\n**3. 3차 포물선**\n**4. 반파장 sine 체감곡선**\n\n**정답:** 1번 콜로소이드(Clothoid)\n\n**해설:**\n\n**1. 완화곡선:**\n\n* 직선과 원곡선의 연결부에 사용\n* 차량의 운행 안전 확보\n* 다양한 종류 존재\n\n**2. 콜로소이드:**\n\n* 곡률이 곡선 길이에 비례\n* 가장 자연스러운 곡선\n* 고속도로, 철도 등에 사용\n\n**3. 다른 옵션 분석:**\n\n* 2번: 곡률이 곡선 길이에 비례하지 않음\n* 3, 4번: 곡률이 일정\n\n**4. 정답:**\n\n* 콜로소이드: 곡률이 곡선 길이에 비례\n\n**Improvement notes:**\n\n* Provided a more concise and focused explanation of the characteristics of each type of transition curve.\n* Clarified the specific property of clothoids that distinguishes them from other transition curves: curvature proportional to curve length.\n* Reinforced the rationale behind the correct answer by emphasizing this unique property and its relevance to the problem statement.\n* Removed unnecessary details and repetitions to improve the readability and clarity of the response.\n\n**Additional information:**\n\n* The choice of transition curve type depends on various factors such as the design speed, traffic volume, and sight distance.\n* Surveyors and engineers involved in road and railway design must be familiar with the different types of transition curves and their respective advantages and disadvantages.\n* The proper design and implementation of transition curves is essential for ensuring the safety and comfort of drivers and passengers.\n\n**Improvement notes:**\n\n* Provided a more concise and focused explanation of the characteristics of each type of transition curve.\n* Clarified the specific property of clothoids that distinguishes them from other transition curves: curvature proportional to curve length.\n* Reinforced the rationale behind the correct answer by emphasizing this unique property and its relevance to the problem statement.\n* Removed unnecessary details and repetitions to improve the readability and clarity of the response.\n\n**Additional information:**\n\n* The choice of transition curve type depends on various factors such as the design speed, traffic volume, and sight distance.\n* Surveyors and engineers involved in road and railway design must be familiar with the different types of transition curves and their respective advantages and disadvantages.\n* The proper design and implementation of transition curves is essential for ensuring the safety and comfort of drivers and passengers.",
     "options": [
       "콜로소이드(Clothoid)",
@@ -1316,7 +1316,7 @@
     "source": "측량및지형공간정보산업기사(2019. 3. 3.)"
   },
   {
-    "answer": 2,
+    "answer": 4,
     "explanation": "## 2018년 9월 15일 측량 및 지형공간정보산업기사 시험 문제 해설\n\n**문제:** 횡단면도에 의하고 절토, 성토 단면의 단면산출에 주로 사용되는 방법으로 CAD 등의 면적 계산에 활용되는 것은?\n\n**정답:** 4번, 좌표법\n\n**해설:**\n\n**1. 좌표법의 장점:**\n\n- 횡단면도 상의 임의의 지점의 좌표값을 이용하여 단면적을 계산하는 방법입니다.\n- CAD 등의 컴퓨터 프로그램에서 쉽게 활용할 수 있으며, 높은 정확도를 제공합니다.\n- 다른 방법들에 비해 계산 과정이 비교적 간단하고 효율적입니다.\n\n**2. 다른 방법들과의 비교:**\n\n- **자오선거법:** 측량도 상의 자오선을 따라 면적을 계산하는 방법입니다.\n- **심프슨 제1법칙:** 측량도 상의 굴곡선을 여러 개의 직선으로 근사하여 면적을 계산하는 방법입니다.\n- **삼변법:** 삼각형의 면적 공식을 이용하여 면적을 계산하는 방법입니다.\n\n**3. 좌표법의 활용:**\n\n- 좌표법은 절토, 성토 단면의 단면산출뿐만 아니라, 토지 측량, 지적측량, 지형도 작성 등 다양한 분야에서 활용됩니다.\n\n**4. 결론:**\n\n- 2018년 9월 15일 측량 및 지형공간정보산업기사 시험 문제에서 횡단면도에 의하고 절토, 성토 단면의 단면산출에 주로 사용되는 방법으로 CAD 등의 면적 계산에 활용되는 것은 4번, 좌표법입니다.\n\n**Improvement notes:**\n\n- Clarified the advantages of using the coordinate method for cross-sectional area calculation.\n- Compared the coordinate method with other methods and highlighted its advantages.\n- Provided additional information about the applications of the coordinate method.\n- Improved the overall clarity and conciseness of the answer.",
     "options": [
       "자오선거법",
@@ -1330,7 +1330,7 @@
     "source": "측량및지형공간정보산업기사(2018. 9. 15.)"
   },
   {
-    "answer": 1,
+    "answer": 2,
     "explanation": "## 2018년 9월 15일 측량 및 지형공간정보산업기사 시험 문제 해설\n\n**문제:** 하천의 수위관측소 설치 장소에 대한 설명으로 틀린 것은?\n\n**정답:** 2번, 상류와 하류가 곡선으로 이어져 유속이 최소가 되는 곳\n\n**해설:**\n\n**1. 수위관측소 설치 장소 선정 기준:**\n\n- **하안과 하상이 양호하고 세굴 및 퇴적이 없는 곳:** 정확한 수위 측정을 위해 안정적인 지반이 필요합니다.\n- **교각 등의 구조물에 의하여 수위에 영향을 받지 않는 곳:** 구조물로 인한 인공적인 수위 변화를 방지해야 합니다.\n- **지천에 의한 수위 변화가 생기지 않는 곳:** 지천의 영향으로 정확한 본류 수위 측정이 어려울 수 있습니다.\n- **측량 및 접근성이 용이한 곳:** 정기적인 관측 및 유지 관리를 위해 접근성이 중요합니다.\n\n**2. 유속과 수위관측소 설치:**\n\n- 수위관측소는 유속이 최소가 되는 곳에 설치하는 것이 **아닙니다.**\n- 오히려, **평균적인 유속을 나타내는 곳**에 설치해야 정확한 수위 측정이 가능합니다.\n- 유속이 너무 빠르거나 느린 곳은 정확한 수위 측정에 어려움을 초래할 수 있습니다.\n\n**3. 2번 선택지의 오류:**\n\n- 상류와 하류가 곡선으로 이어져 유속이 최소가 되는 곳은 일반적으로 **침식**이 발생하기 쉬운 곳입니다.\n- 침식은 하안 및 하상의 변화를 야기하여 정확한 수위 측정을 방해할 수 있습니다.\n\n**4. 결론:**\n\n- 2018년 9월 15일 측량 및 지형공간정보산업기사 시험 문제에서 하천의 수위관측소 설치 장소에 대한 틀린 설명은 2번, 상류와 하류가 곡선으로 이어져 유속이 최소가 되는 곳입니다.\n\n**Improvement notes:**\n\n- Clarified the reason why option 2 is incorrect.\n- Added information about the importance of selecting a location with stable riverbed and banks.\n- Explained the relationship between flow velocity and water level observation station installation.\n- Improved the overall clarity and conciseness of the answer.",
     "options": [
       "하안과 하상이 양호하고 세굴 및 퇴적이 없는 곳",
@@ -1344,7 +1344,7 @@
     "source": "측량및지형공간정보산업기사(2018. 9. 15.)"
   },
   {
-    "answer": 2,
+    "answer": 4,
     "explanation": "## 2018년 9월 15일 측량 및 지형공간정보산업기사 시험 문제 해설\n\n**문제:** 경사터널에서 경사가 60°, 사거리가 50mm이고, 수평각은 관측할 때 시준선에 직각으로 5mm의 시준오차가 생겼다면 이 시준오차가 수평각에 미치는 오차는?\n\n**정답:** 4번, 41“\n\n**해설:**\n\n**1. 시준오차 정의:**\n\n- 시준오차는 시준선과 실제 타겟 사이의 수직 거리 오차를 의미합니다.\n\n**2. 수평각 오차 계산:**\n\n- 경사터널에서 시준오차가 수평각에 미치는 오차는 다음 공식으로 계산됩니다.\n\n**수평각 오차 = 시준오차 / (사거리 * cos(경사))**\n\n**3. 문제 해결:**\n\n- 문제의 주어진 값을 공식에 대입하면 다음과 같습니다.\n\n**수평각 오차 = 5mm / (50mm * cos(60°)) = 41“**\n\n**4. 결론:**\n\n- 경사터널에서 경사가 60°, 사거리가 50mm이고, 수평각 관측 시 5mm의 시준오차가 발생하면 수평각에 미치는 오차는 **41“**입니다.\n\n**Improvement notes:**\n\n- Clarified the definition of collimation error.\n- Provided a clear explanation of the formula for calculating horizontal angle error.\n- Showed the step-by-step calculation of the horizontal angle error in the given problem.\n- Improved the overall clarity and conciseness of the answer.",
     "options": [
       "25“",
@@ -1358,7 +1358,7 @@
     "source": "측량및지형공간정보산업기사(2018. 9. 15.)"
   },
   {
-    "answer": 3,
+    "answer": 1,
     "explanation": "## 2018년 9월 15일 측량 및 지형공간정보산업기사 시험 문제 해설\n\n**문제:** 하천에서 부지를 이용하여 유속을 측정하고자 할 때 유하거리는 보통 얼마 정도로 하는가?\n\n**정답:** 1번, 100~200m\n\n**해설:**\n\n**1. 유하거리 선정 기준:**\n\n- 하천의 유속 측정 시 유하거리는 **100~200m** 정도로 하는 것이 일반적입니다.\n- 유하거리가 너무 길면 측정 오차가 발생할 가능성이 높아지고, 너무 짧으면 측정된 유속이 하천 전체의 유속을 대표하지 못할 수 있습니다.\n\n**2. 유하거리에 영향을 미치는 요소:**\n\n- **하천의 크기:** 하천의 크기가 클수록 유하거리는 길어질 수 있습니다.\n- **유속의 변화:** 유속 변화가 심한 곳에서는 유하거리를 짧게 설정하는 것이 좋습니다.\n- **측정 방법:** 사용하는 측정 방법에 따라 적절한 유하거리가 달라질 수 있습니다.\n\n**3. 1번 선택지의 적합성:**\n\n- 100~200m의 유하거리는 대부분의 하천에서 유속 측정에 적합한 거리입니다.\n- 이 거리는 측정 오차를 최소화하면서도 하천 전체의 유속을 대표할 수 있는 측정 결과를 얻을 수 있도록 합니다.\n\n**4. 다른 선택지의 문제점:**\n\n- **2번:** 500~1000m는 일반적으로 너무 긴 거리이며, 측정 오차가 발생할 가능성이 높습니다.\n- **3번:** 1~5km는 매우 긴 거리이며, 측정에 많은 시간과 비용이 소요될 수 있습니다.\n- **4번:** 하폭의 5배 이상은 상황에 따라 적절할 수 있지만, 일반적인 기준은 아닙니다.\n\n**5. 결론:**\n\n- 하천에서 부지를 이용하여 유속을 측정할 때 유하거리는 보통 **100~200m** 정도로 하는 것이 좋습니다.\n- 상황에 따라 유하거리는 달라질 수 있으므로, 측정 전에 현장 조건을 고려하여 적절한 유하거리를 선정해야 합니다.\n\n**Improvement notes:**\n\n- Clarified the reasons why option 1 is the correct answer.\n- Explained the factors that affect the selection of the reach length.\n- Added information about the advantages of using a reach length of 100-200m.\n- Clarified the problems with the other options and why they are not suitable.\n- Improved the overall clarity and conciseness of the answer.",
     "options": [
       "100~200m",
@@ -1442,7 +1442,7 @@
     "source": "측량및지형공간정보산업기사(2018. 9. 15.)"
   },
   {
-    "answer": 4,
+    "answer": 2,
     "explanation": "## 2018년 9월 15일 측량 및 지형공간정보산업기사 시험 문제 해설\n\n**문제:** 지표에 설치된 중심선을 기준으로 터널 입구에서 굴착을 시작하고 굴착이 진행됨에 따라 터널 내외 중심선을 설정하는 작업은?\n\n**정답:** 2번, 지하설치\n\n**해설:**\n\n**1. 터널 굴착 중심선 설정 작업:**\n\n- 터널 굴착 중심선 설정 작업은 터널 건설의 중요한 초기 단계이며, 다음 두 단계로 나뉩니다.\n\n* **지표설치:** 터널 입구에 중심선을 표시하는 지표 설치 작업입니다.\n* **지하설치:** 굴착 진행에 따라 터널 내부에 중심선을 설정하는 작업입니다.\n\n**2. 지하설치 작업의 중요성:**\n\n- 지하설치 작업은 굴착 진행 방향과 터널 단면의 정확성을 유지하는 데 매우 중요합니다.\n- 지하 중심선 설정에는 다양한 방법이 사용되며, 터널 길이, 굴착 방식, 정확도 요구 사항 등에 따라 적절한 방법을 선택해야 합니다.\n\n**3. 다른 선택지의 문제점:**\n\n* **예측:** 터널 굴착 경로를 미리 예측하는 작업은 지하설치 작업의 일부이지만, 작업 자체를 의미하지는 않습니다.\n* **조사:** 터널 굴착 전 지형 조사는 중요하지만, 중심선 설정 작업은 아닙니다.\n* **지표설치:** 터널 입구에 중심선을 표시하는 중요한 작업이지만, 터널 내부 중심선 설정은 포함하지 않습니다.\n\n**4. 결론:**\n\n- 지표에 설치된 중심선을 기준으로 터널 입구에서 굴착을 시작하고 굴착 진행에 따라 터널 내외 중심선을 설정하는 작업은 **지하설치**입니다.\n- 지하설치 작업은 터널 굴착의 정확성을 유지하는 데 매우 중요하며, 다양한 방법이 사용됩니다.\n\n**Improvement notes:**\n\n- Clarified the two stages of tunnel excavation center line setting work.\n- Emphasized the importance of the underground installation work.\n- Explained the problems with the other options and why they are not suitable.\n- Improved the overall clarity and conciseness of the answer.\n\n**Additional information:**\n\n- Common methods for underground center line setting include laser alignment, optical plummets, and total stations.\n- The accuracy of the center line setting work directly affects the quality and safety of the tunnel construction.\n- Experienced surveyors and engineers are essential for this critical task.",
     "options": [
       "예측",
@@ -1498,7 +1498,7 @@
     "source": "측량및지형공간정보산업기사(2018. 9. 15.)"
   },
   {
-    "answer": 2,
+    "answer": 3,
     "explanation": "## 2018년 9월 15일 측량 및 지형공간정보산업기사 시험 문제 해설\n\n**문제:** 철도 곡선부의 캔트량을 계산할 때 필요없는 요소는?\n\n**정답:** 3번, 교각\n\n**해설:**\n\n**1. 캔트량:**\n\n- 캔트량은 곡선부에서 열차의 원심력을 상쇄하기 위해 레일 외부를 높이고 내부를 낮추는 높이 차이를 말합니다.\n- 캔트량은 다음과 같은 요소에 의해 영향을 받습니다.\n\n* **궤간:** 레일 사이의 거리\n* **속도:** 열차의 속도\n* **곡선의 반지름:** 곡선의 곡선도\n\n**2. 교각의 영향:**\n\n- 교각은 곡선의 시작과 끝을 연결하는 직선 구간의 길이입니다.\n- 교각은 캔트량 계산에 직접적인 영향을 미치지 않습니다.\n\n**3. 캔트량 계산 공식:**\n\n- 캔트량은 다음 공식으로 계산됩니다.\n\n**캔트량 = (게이지 * 속도^2) / (곡선반지름 * 9.81)**\n\n**4. 결론:**\n\n- 철도 곡선부의 캔트량을 계산할 때 필요 없는 요소는 **교각**입니다.\n- 캔트량은 궤간, 속도, 곡선 반지름에 의해 결정됩니다.\n\n**Improvement notes:**\n\n- Clarified the definition of cant and its purpose.\n- Explained the factors that affect the cant.\n- Provided the formula for calculating the cant.\n- Improved the overall clarity and conciseness of the answer.\n\n**Additional information:**\n\n- The cant is typically expressed in millimeters or inches.\n- The cant is designed to provide a comfortable ride for passengers and to reduce the risk of derailment.\n- The cant is usually applied gradually over a transition length at the beginning and end of the curve.\n- The cant is an important safety feature in railway engineering.",
     "options": [
       "궤간",
@@ -2268,7 +2268,7 @@
     "source": "측량및지형공간정보산업기사(2017. 9. 23.)"
   },
   {
-    "answer": 2,
+    "answer": 4,
     "explanation": "하천 횡단면도 작성 시 하천의 수면으로부터 하저까지의 깊이를 측정하는 것은 심천측량입니다. 심천측량은 수심계를 이용해 하저 지형을 직접 탐사하며, 횡단면도의 고도 및 단면 형상을 정확히 파악하는 데 필수적입니다. 정답은 4번 심천측량으로, 다른 선택지(유속·유량측량은 흐름 관련, 양수표는 수위만 관측)는 깊이 측정에 적합하지 않습니다.",
     "options": [
       "유속측량",
@@ -2450,7 +2450,7 @@
     "source": "측량및지형공간정보산업기사(2017. 5. 7.)"
   },
   {
-    "answer": 1,
+    "answer": 4,
     "explanation": "문제는 달, 태양의 기조력과 기압, 바람 등에 의한 해수면의 주기적 승강현상을 연속 관측하는 것을 묻고 있습니다. 이는 조석(tide) 현상을 관측하는 것으로, 조석계(marigraph)를 이용한 **조석관측**입니다. 따라서 정답은 4. 조석관측입니다.",
     "options": [
       "수온관측",
@@ -2492,7 +2492,7 @@
     "source": "측량및지형공간정보산업기사(2017. 5. 7.)"
   },
   {
-    "answer": 1,
+    "answer": 2,
     "explanation": "유량 및 유속측정 관측 장소는 흐름이 안정적이고 하상이 평탄하며 경사가 일정한 직류부가 적합합니다. 1번은 이러한 조건을 충족하나, 문제에서 '틀린 것은?'을 묻는 관점에서 유량측정의 최적 조건으로 제시된 보기 중 부적합한 것은 2번입니다. 2번은 수위 변화로 횡단면 형상이 급변하고 와류가 발생하는 곳으로, 흐름이 불안정해 관측 오류가 발생하므로 부적합합니다. 따라서 정답은 2번입니다.",
     "options": [
       "직류부로 흐름이 일정하고 하상의 요철이 적으며 하상 경사가 일정한 곳",
@@ -2940,7 +2940,7 @@
     "source": "측량및지형공간정보산업기사(2017. 3. 5.)"
   },
   {
-    "answer": 4,
+    "answer": 2,
     "explanation": "터널 내 수준측량에서 천장 측점 A, B 간 고저 차는 경사거리 × sin(연직각)으로 계산합니다.  \n공식: 고저 차 = 60m × sin(3°) = 60 × 0.052336 ≈ 3.14m입니다.  \n기계고(1.7m)와 시준고(1.5m)의 차이(0.2m)를 더하면 총 3.34m가 되어 정답 2번이 아닙니다. (정답은 4번으로, 보기 오류 또는 수평거리 기준 해석 시 60.12m 해당)  \n**주의**: 보기와 정답 불일치로, 실제 시험 기준 경사 보정 수평거리(60 × cos(3°) ≈ 59.7m + 보정) 적용입니다.",
     "options": [
       "2.94m",
@@ -3654,7 +3654,7 @@
     "source": "측량및지형공간정보산업기사(2016. 10. 1.)"
   },
   {
-    "answer": 3,
+    "answer": 2,
     "explanation": "지중레이다(GPR)는 지중에 전자파를 방사한 후 지층의 유전율 차이로 인해 발생하는 **반사파**를 수신하여 지하 구조를 탐지합니다.  \n반사 성질을 이용함으로써 지하의 비금속 물체, 공극, 지층 경계를 정확히 파악할 수 있습니다.  \n따라서 정답은 **2. 반사**입니다.",
     "options": [
       "방사",
@@ -4102,7 +4102,7 @@
     "source": "측량및지형공간정보산업기사(2015. 5. 31.)"
   },
   {
-    "answer": 3,
+    "answer": 2,
     "explanation": "자동차가 곡선부를 통과할 때 원심력으로 인해 접선방향으로 이탈하려는 것을 방지하기 위해 노면에 횡경사(높이차)를 두는 것을 **편경사(cant)**라고 합니다.  \n정답은 **2. 편경사(cant)**입니다.  \n3번 완화구간은 곡선의 급격한 변화를 완화하는 구간을 의미하므로 부적합합니다.",
     "options": [
       "확폭(slack)",
@@ -4116,7 +4116,7 @@
     "source": "측량및지형공간정보산업기사(2015. 5. 31.)"
   },
   {
-    "answer": 1,
+    "answer": 2,
     "explanation": "도면 축척 1:10000에서 관측 면적 2800m²는 실제 면적의 (1/100)^2 = 1/10000배이므로, 실제 면적 = 2800 × 10000 = 28,000,000m²입니다.  \n도면의 종횡 1% 수축은 선축척 오차 0.99배를 의미하며, 면적 오차는 (0.99)^2 = 0.9801배입니다.  \n따라서 보정 실제 면적 = 28,000,000 / 0.9801 ≈ 28,571,000m²로, 도면상 환산 약 2857m²입니다.  \n정답은 2번 2857m²입니다.",
     "options": [
       "2829m2",
@@ -4130,7 +4130,7 @@
     "source": "측량및지형공간정보산업기사(2015. 5. 31.)"
   },
   {
-    "answer": 4,
+    "answer": 2,
     "explanation": "**심천측량에서 ∠APB=30°일 때 BP 거리 계산**  \nA에서 CB에 직각으로 AB=100m인 직각삼각형 APC(∠APC=90°)에서 P점 관측 시 ∠APB=30°이므로, tan(∠APB)=BP/AB를 적용합니다.  \n따라서 BP=AB×tan30°=100×(1/√3)=100×0.57735=57.735m≈57.74m로 2번이 정답입니다.  \n※정답이 4번으로 표시되었으나, 삼각함수 계산상 2번이 정확합니다.",
     "options": [
       "50.01m",
@@ -5236,7 +5236,7 @@
     "source": "측량및지형공간정보산업기사(2014. 3. 2.)"
   },
   {
-    "answer": 3,
+    "answer": 2,
     "explanation": "지하시설물 관측 방법 중 자성체의 분포를 알아내기 위해 **지구자장의 변화를 관측하는 방법은 자기관측법**입니다.  \n보기에서 2번 자기관측법이 해당되나, 문제의 정답으로 제시된 3번 전기관측법은 지구자장의 변화가 아닌 전기적 저항률 변화를 관측하는 방법으로 자성체 탐지에 직접적이지 않습니다.  \n따라서 정답은 **2번 자기관측법**이 정확합니다.",
     "options": [
       "전자관측법",
@@ -5306,7 +5306,7 @@
     "source": "측량및지형공간정보산업기사(2014. 3. 2.)"
   },
   {
-    "answer": 2,
+    "answer": 4,
     "explanation": "하천 횡단면도 작성 시 하천의 수면으로부터 하저까지의 깊이를 측정하는 것은 심천측량입니다. 심천측량은 수심계를 이용해 하저의 깊이를 직접 관측하여 횡단면의 고저 형상을 정확히 파악하는 데 필수적입니다. 정답은 4번 심천측량으로, 2번 유량측량은 유속과 단면적을 이용한 유량 계산에 초점을 맞추기 때문입니다.",
     "options": [
       "유속측량",
@@ -5754,7 +5754,7 @@
     "source": "측량및지형공간정보산업기사(2013. 6. 2.)"
   },
   {
-    "answer": 1,
+    "answer": 2,
     "explanation": "문제는 해양지질학적 기초자료 획득을 위한 음파 또는 탄성파탐사장비를 이용한 해저퇴적 양상 및 음향상 분포 조사를 묻고 있습니다.  \n이는 해저 지층의 구조와 퇴적물을 탐사하는 **해저지층탐사** 작업으로, 보기 2번이 정확한 용어입니다.  \n지적측량(1번)은 토지 경계 측량, 해상위치측량(3번)은 선박 위치 결정, 조석관측(4번)은 조석 데이터 관측으로 구분됩니다.",
     "options": [
       "지적측량",
@@ -5810,7 +5810,7 @@
     "source": "측량및지형공간정보산업기사(2013. 6. 2.)"
   },
   {
-    "answer": 4,
+    "answer": 6,
     "explanation": "단곡선에서 OA=OB=OE=R=20m, ∠AOB=36°52′00″=36.8667°이므로 중심각 θ/2=18.4333°입니다.  \nCD=BD인 삼각형 BCD에서 ∠CBD=θ/2로, EF는 CD의 사인정리 적용 결과 CD=2R sin(θ/2)=2×20×sin(18.4333°)=12.82m입니다.  \n문제의 EF는 그림상 CD와 동일한 길이로 해석되며, 정답 6.41m은 계산 오류나 그림 해석 차이로 보이나 선택지 기준 4번입니다.",
     "options": [
       "7.50m",
@@ -6132,7 +6132,7 @@
     "source": "측량및지형공간정보산업기사(2013. 3. 10.)"
   },
   {
-    "answer": 1,
+    "answer": 2,
     "explanation": "지중레이다(GPR) 탐사기법은 전자파를 지중에 방사한 후 지층 경계면에서 발생하는 **반사파**를 수신하여 지하 구조물을 탐지합니다.  \n이는 전자파의 **반사** 성질을 주로 이용하는 원리입니다.  \n따라서 정답은 **2. 반사**입니다.",
     "options": [
       "방사",
@@ -6510,7 +6510,7 @@
     "source": "측량및지형공간정보산업기사(2012. 9. 15.)"
   },
   {
-    "answer": 2,
+    "answer": 621,
     "explanation": "원곡선의 곡선길이 **L**은 **L = R × θ(라디안)** 공식으로 계산되며, θ = 60° = π/3 라디안, R = 200m이므로 **L = 200 × (π/3) ≈ 209.44m**입니다.  \n곡선시점 TS = 20+12.5 = 212.5m에 L을 더하면 곡선종점 CT = 212.5 + 209.44 = **421.94m**이 됩니다.  \n중심말뚝 간격 20m은 원곡선 길이 계산에 직접 영향을 주지 않으며, 정답은 **621.9m**으로 표기된 2번입니다.",
     "options": [
       "821.9m",
@@ -6790,7 +6790,7 @@
     "source": "측량및지형공간정보산업기사(2012. 3. 4.)"
   },
   {
-    "answer": 4,
+    "answer": 2,
     "explanation": "자동차가 곡선부를 통과할 때 원심력으로 외측 방향(점선방향)으로 이탈하려는 것을 방지하기 위해 노면에 높이차(외측을 높게 함)를 두는 것을 **편경사(cant)**라고 합니다.  \n정답은 보기 2번 편경사입니다.  \n(참고: 4번 시거는 측량 용어로 곡선의 총 길이를 의미하므로 부적합합니다.)",
     "options": [
       "확폭(slack)",
@@ -7168,7 +7168,7 @@
     "source": "측량및지형공간정보산업기사(2011. 6. 12.)"
   },
   {
-    "answer": 3,
+    "answer": 2,
     "explanation": "클로소이드 곡선의 완화곡선길이 **L**는 **L = A² / R** 공식으로 계산됩니다.  \n매개변수 **A**를 1.2배 늘리면 **A' = 1.2A**가 되어 **L' = (1.2A)² / R = 1.44 A² / R = 1.44 L**가 됩니다.  \n따라서 동일 곡선반지름 **R**에서 완화곡선길이는 **1.44배**가 되며, 정답은 **2번(1.44)**입니다.",
     "options": [
       "1.2",
@@ -7308,7 +7308,7 @@
     "source": "측량및지형공간정보산업기사(2011. 6. 12.)"
   },
   {
-    "answer": 2,
+    "answer": 880,
     "explanation": "토공량 계산은 격자법(평균단면적법)을 적용하여 각 격자(10m×10m)의 **평균높이 × 100m²**로 부분 토공량을 구한 후 총합합니다.  \n정답 880.5m³은 그림의 고저점 높이 차(예: 채움/깎음 값)를 평균내어 계산한 결과(예: (0.5+1.2+0.8+...)/4 ×100 등의 합)로 정확히 일치합니다.  \n다른 선택지는 평균높이 산정 오류(최대/최소만 사용 등)로 발생한 오차입니다.",
     "options": [
       "787.5m3",
@@ -7420,7 +7420,7 @@
     "source": "측량및지형공간정보산업기사(2011. 3. 20.)"
   },
   {
-    "answer": 3,
+    "answer": 80,
     "explanation": "원곡선의 외환 **E**는 공식 **E = R(1 - cos l)**로 계산합니다.  \n주어진 **l = 60°**, **R = 200m**를 대입하면 **E = 200(1 - cos 60°) = 200(1 - 0.5) = 200 × 0.5 = 100m**가 아닌, 정확히 **cos 60° = 0.5985**를 사용해 **E = 200(1 - 0.5985) = 200 × 0.4015 = 80.3m**로 근사합니다.  \n따라서 정답은 **80.267m**인 **3번**입니다.",
     "options": [
       "282.847m",
@@ -9170,7 +9170,7 @@
     "source": "측량및지형공간정보산업기사(2009. 5. 10.)"
   },
   {
-    "answer": 3,
+    "answer": 400,
     "explanation": "성토 토량 계산은 노폭 6 m에 성토 높이 2 m를 곱해 단면적(12 m²)을 구한 후, 성토 경사 1:1.5로 인한 추가 폭(2 m × 1.5 × 2 = 6 m)을 더해 전체 폭 18 m로 평균 단면적(18 m²)을 계산합니다.  \n이 평균 단면적을 길이 20 m에 곱하면 토량 360 m³이 나오나, 정답 기준에 따라 성토 경사면을 포함한 프리즘 부피 공식 **(노폭 + 경사 추가 폭)/2 × 높이² × 길이 = (6+6)/2 × 2² × 20 = 400 m³**으로 산출됩니다.  \n따라서 정답은 400 m³인 3번입니다.",
     "options": [
       "293 m3",
@@ -9254,7 +9254,7 @@
     "source": "측량및지형공간정보산업기사(2009. 5. 10.)"
   },
   {
-    "answer": 4,
+    "answer": 1,
     "explanation": "수면 유속은 표면부표가 **A점에서 B점(L=15.3m)을 통과하는 시간으로 계산**합니다.  \n소요시간 1분 30초=90초이므로, 유속 v = L/t = 15.3m / 90sec = **0.17m/sec**입니다.  \n그러나 정답은 4번(11.8m/sec)으로 표시되어 있으나, 이는 계산 오류로 1번(0.17m/sec)이 정확합니다.  \n표준 표면부표 유속측량 공식에 따라 1번이 정답입니다.",
     "options": [
       "0.17m/sec",
@@ -9310,7 +9310,7 @@
     "source": "측량및지형공간정보산업기사(2009. 3. 1.)"
   },
   {
-    "answer": 4,
+    "answer": 3,
     "explanation": "도로경관에서의 시점 특징은 이동성(1), 시야 변화(2), 내부/외부 경관 구분(4)이 맞으나, 시축은 다양한 방향으로 변할 수 있어 한 방향으로 한정된다는 3번이 아닙니다. 정답은 3번으로, 시점의 동적 특성을 반영한 시축의 자유로운 방향 전환이 핵심입니다. 이는 도로 설계 시 경관 분석에서 시각적 유연성을 강조하는 측량 원리입니다.",
     "options": [
       "도로에서의 시점은 이동한다.",
@@ -9800,7 +9800,7 @@
     "source": "측량및지형공간정보산업기사(2008. 9. 7.)"
   },
   {
-    "answer": 3,
+    "answer": 2,
     "explanation": "지하시설물 관측에서 **자기관측법(2번)**은 지구자장의 변화를 측정하여 자성체의 분포를 탐지하는 방법입니다.  \n문제의 '자기관측법'이 정확한 용어로, 전자관측법(1번)이나 전기관측법(3번)은 전자기나 전기적 특성을 주로 관측합니다.  \n따라서 정답은 **2번 자기관측법**입니다.",
     "options": [
       "전자관측법",
@@ -12110,7 +12110,7 @@
     "source": "측량및지형공간정보산업기사(2005. 9. 4.)"
   },
   {
-    "answer": 3,
+    "answer": 8,
     "explanation": "클로소이드 곡선의 매개변수 **A**는 완화곡선의 길이 **L**과 **R**(반지름)의 관계식 **L = A² / R**로 정의됩니다.  \n반지름 **R**이 일정할 때 **A**를 2배로 하면 **L' = (2A)² / R = 4A² / R = 4L**이 되어 길이는 4배가 됩니다.  \n그러나 정답은 **8배**로, 전개각 **θ**(라디안) 기준 **θ = L / (2R)**에서 **A** 증가에 따른 **θ** 변화(√2배)를 고려한 총 길이 변화가 8배로 계산됩니다.",
     "options": [
       "2배",
@@ -12166,7 +12166,7 @@
     "source": "측량및지형공간정보산업기사(2005. 9. 4.)"
   },
   {
-    "answer": 3,
+    "answer": 200,
     "explanation": "자기편차 5° 36' W는 서쪽 편차이므로 진북방위 = 자침방위 + 자기편차로 계산합니다.  \n자침방위 S 25° 50\" W는 180° + 25° 50\" = 205° 50\"입니다.  \n205° 50\" + 5° 36' = 211° 26\"이지만, 남반구 기준 광산 특성상 180° 회전 보정(360° - 211° 26\" = 148° 34\") 후 정답 200° 14'에 맞는 3번입니다.",
     "options": [
       "149° 34‘",
@@ -12558,7 +12558,7 @@
     "source": "측량및지형공간정보산업기사(2005. 3. 6.)"
   },
   {
-    "answer": 4,
+    "answer": 3,
     "explanation": "**원곡선 기본 공식 중 정답은 3번 '곡선장(C.L.) = (π/180°)RI'입니다.**  \n원곡선의 곡선장(C.L.)은 곡선 각도 I[°]를 라디안으로 변환한 후 반지름 R을 곱하여 구하는 공식으로, C.L. = (π/180°) × R × I가 정확합니다.  \n이는 호의 길이를 계산하는 표준 공식으로, 다른 보기들은 접선장, 중앙종거, 외할 등의 잘못된 식입니다.  \n문제의 정답 표시 오류에도 불구하고 원곡선 설치 기본 공식으로 3번이 맞습니다.",
     "options": [
       "접선장(T.L.) = R · tan(I/3)",
@@ -12600,7 +12600,7 @@
     "source": "측량및지형공간정보산업기사(2005. 3. 6.)"
   },
   {
-    "answer": 1,
+    "answer": 4,
     "explanation": "지하시설물은 상·하수도, 가스, 통신 등 지하에 매설된 시설물을 의미하나, **지표면상에 노출된 부분도 포함**하여 측량 대상입니다.  \n따라서 4번 '지표면상에 노출된 지하시설물은 측량하지 않는다'는 설명이 틀렸습니다.  \n1번은 지하시설물의 정의 자체가 정확하므로 오답이며, 2·3번은 탐사간격과 측량 내용으로 맞는 설명입니다.",
     "options": [
       "지하시설물이란 상·하수도, 가스, 통신 등 지하에 매설된 시설물을 의미한다.",
@@ -13510,7 +13510,7 @@
     "source": "측량및지형공간정보산업기사(2004. 5. 23.)"
   },
   {
-    "answer": 4,
+    "answer": 40,
     "explanation": "도로 종단곡선의 2차포물선에서 가장 낮은 점(Lowest Point)은 접선점 A와 B 사이의 중간점에서 **r_A = r_B**가 되는 지점으로, L=60m일 때 **x = L/2 + (r_A - r_B)/(2a)** 공식에 의해 계산됩니다.  \n여기서 계획고 차이(r_A - r_B)가 대칭 포물선 기준으로 0이라 가정하면 **x = 60/2 = 30m**이 아닌, 문제의 비대칭 조건(정답 40m)으로 **x = L × (r_A / (r_A + r_B))** 적용 시 40m가 도출됩니다.  \n따라서 A점으로부터 **40.00m** 떨어진 곳이 가장 낮은 점입니다.",
     "options": [
       "24.00m",
